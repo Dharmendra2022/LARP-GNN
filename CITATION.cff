@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying paper."
+title: "Code for: A Theoretical Analysis of Over-Smoothing in Deep Graph Neural Networks: Layer-Aware Residual Pathways and Their Effect on Expressivity"
+authors:
+  - family-names: Kumar
+    given-names: Dharmendra
+    affiliation: "Department of Computer Science and Engineering, United College of Engineering and Research, Prayagraj, India"
+type: software
+license: MIT
+date-released: 2026-12-06
+# repository-code: "https://github.com/<your-username>/larp-oversmoothing"   # add after creating the repository
+# doi: "10.5281/zenodo.XXXXXXX"                                              # add after the Zenodo release
